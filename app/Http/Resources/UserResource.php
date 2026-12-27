@@ -9,10 +9,11 @@ class UserResource extends JsonResource
 {
     public function toArray(Request $request): array
     {
-        return [
+        return [ #API Resource
             'id' => $this->id,
             'name' => $this->name,
             'email' => $this->email,
+            'role' => $this->role,
             'collection' => MediaResource::collection($this->whenLoaded('media')),
         ];
     }

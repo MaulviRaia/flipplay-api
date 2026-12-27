@@ -18,6 +18,7 @@ class Media extends Model
         'count',
         'year',
         'synopsis',
+        'image_path',
     ];
 
     public function users()
